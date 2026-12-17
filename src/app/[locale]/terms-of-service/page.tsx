@@ -1,11 +1,11 @@
-import {pageMetadata} from '@/lib/metadata';
+import InformationPage, {informationMetadata} from '@/components/InformationPage';
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import type { Metadata } from 'next';
 
 export async function generateMetadata({params}:{params:Promise<{locale:string}>}):Promise<Metadata> {
- const {locale}=await params;const m=(await import(`@/messages/${locale}.json`)).default;
- return pageMetadata(locale,'/terms-of-service',m.terms.title,locale==='zh'?'采图亚公园独立指南：'+m.terms.title:'Cetățuia Park independent guide: '+m.terms.title);
+  const {locale} = await params;
+  return informationMetadata(locale, 'terms-of-service');
 }
 
 function TermsContent() {
@@ -61,5 +61,5 @@ export default async function TermsPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <TermsContent />;
+  return <InformationPage locale={locale} page="terms-of-service"><TermsContent /></InformationPage>;
 }

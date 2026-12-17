@@ -1,11 +1,11 @@
-import {pageMetadata} from '@/lib/metadata';
+import InformationPage, {informationMetadata} from '@/components/InformationPage';
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
 
 export async function generateMetadata({params}:{params:Promise<{locale:string}>}):Promise<Metadata> {
- const {locale}=await params;const m=(await import(`@/messages/${locale}.json`)).default;
- return pageMetadata(locale,'/cookie-settings',m.cookieSettings.title,locale==='zh'?'采图亚公园独立指南：'+m.cookieSettings.title:'Cetățuia Park independent guide: '+m.cookieSettings.title);
+  const {locale} = await params;
+  return informationMetadata(locale, 'cookie-settings');
 }
 
 export default async function CookiePage({
@@ -15,5 +15,5 @@ export default async function CookiePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <CookieSettingsClient />;
+  return <InformationPage locale={locale} page="cookie-settings"><CookieSettingsClient /></InformationPage>;
 }

@@ -38,7 +38,7 @@ export default async function ForestWalk({params}: Props) {
   const schema = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      {'@type':'ListItem',position:1,name:'Cetățuia Park',item:origin+'/'+locale},
+      {'@type':'ListItem',position:1,name: zh ? '采图亚公园' : 'Cetățuia Park',item:origin+'/'+locale},
       {'@type':'ListItem',position:2,name:copy.title,item:origin+'/'+locale+path},
     ],
   };

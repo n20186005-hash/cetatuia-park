@@ -53,7 +53,7 @@ export default async function GuidePage({params}: GuideProps) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      {'@type': 'ListItem', position: 1, name: 'Cetățuia Park', item: `${origin}/${locale}`},
+      {'@type': 'ListItem', position: 1, name: zh ? '采图亚公园' : 'Cetățuia Park', item: `${origin}/${locale}`},
       {'@type': 'ListItem', position: 2, name: content.title, item: `${origin}/${locale}/guides/${slug}`},
     ],
   };

@@ -11,6 +11,7 @@ export function pageMetadata(locale: string, path: string, title: string, descri
   const url = `${origin}/${locale}${path}`;
   return {
     title, description,
+    robots: {index: true, follow: true},
     alternates: {canonical: url, languages: languageUrls(path)},
     openGraph: {title, description, url, siteName: 'Cetățuia Park', type: 'website', locale: locale === 'zh' ? 'zh_CN' : 'en_US'},
   };

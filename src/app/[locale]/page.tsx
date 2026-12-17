@@ -73,7 +73,7 @@ export default async function HomePage({
           </div>
         </section>
         <SourceNotes locale={locale} checkedDate="2026-11-23"/>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'TouristAttraction',name:'Parcul Cetățuia',url:`https://www.cetatuiapark.com/${locale}`,geo:{'@type':'GeoCoordinates',latitude:46.7753341,longitude:23.5816514},address:{'@type':'PostalAddress',streetAddress:'Strada Emil Racoviță 60a',postalCode:'400124',addressLocality:'Cluj-Napoca',addressCountry:'RO'}})}}/>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'TouristAttraction',name:locale==='zh'?'采图亚公园':'Cetățuia Park',alternateName:'Parcul Cetățuia',url:`https://www.cetatuiapark.com/${locale}`,geo:{'@type':'GeoCoordinates',latitude:46.7753341,longitude:23.5816514},address:{'@type':'PostalAddress',streetAddress:'Strada Emil Racoviță 60a',postalCode:'400124',addressLocality:'Cluj-Napoca',addressCountry:'RO'}})}}/>
       </main>
       <Footer />
     </>

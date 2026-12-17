@@ -1,11 +1,11 @@
-import {pageMetadata} from '@/lib/metadata';
+import InformationPage, {informationMetadata} from '@/components/InformationPage';
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import type { Metadata } from 'next';
 
 export async function generateMetadata({params}:{params:Promise<{locale:string}>}):Promise<Metadata> {
- const {locale}=await params;const m=(await import(`@/messages/${locale}.json`)).default;
- return pageMetadata(locale,'/privacy-policy',m.privacy.title,locale==='zh'?'采图亚公园独立指南：'+m.privacy.title:'Cetățuia Park independent guide: '+m.privacy.title);
+  const {locale} = await params;
+  return informationMetadata(locale, 'privacy-policy');
 }
 
 function PrivacyContent() {
@@ -61,5 +61,5 @@ export default async function PrivacyPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <PrivacyContent />;
+  return <InformationPage locale={locale} page="privacy-policy"><PrivacyContent /></InformationPage>;
 }
