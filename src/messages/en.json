@@ -127,7 +127,20 @@
   "gallery": {
     "title": "Photo Gallery",
     "subtitle": "Retained reference images. Their exact locations have not been independently verified.",
-    "captions": [],
+    "captions": [
+      "Old town rooftops and a church spire at sunset, with a panorama panel in the foreground",
+      "Tree shadows across a stone monument base inscribed “EROILOR NEAMULUI”",
+      "White beams crossing the night sky around an orange metal tower",
+      "Steps leading to an arched passage through a stone wall, with daylight at the far end",
+      "A red cycle lane curving past a row of buildings and a church clock tower",
+      "Layers of golden rock exposed beneath trees on a hillside",
+      "City lights and an illuminated church spire under the moon",
+      "A lookout path beside a low stone wall overlooking the city and distant hills",
+      "A steeply pitched roof and a tall tower with a square canopy, viewed from a grassy slope",
+      "Visitors seated at a hillside lookout above red roofs and trees",
+      "A synagogue across the street with a striped façade, round windows and four domed turrets",
+      "A black-and-white panorama panel lined up with the old town skyline"
+    ],
     "viewAll": "View on Google Maps",
     "reference": "Reference image — location unverified"
   },

@@ -4,7 +4,8 @@ export type VisitDetails = {
   address: string;
   operator?: string;
   contact?: {en: string; zh: string};
-  photo?: string;
+  photo: string;
+  photoAlt: {zh: string; en: string};
   photoCredit?: string;
 };
 
@@ -1597,6 +1598,7 @@ export const nearbyAttractions = [
 
 export const visitDetails: Record<string, VisitDetails> = {
   "central-park-casino": {
+    "photoAlt": {"zh": "俯瞰中央公园的白色卡西诺展馆、弧形廊道和湖面", "en": "The white Casino building, curved colonnades and lake in Central Park seen from above"},
     "kind": "garden",
     "address": "Aleea Stadionului",
     "query": "Parcul Central Simion Bărnuțiu Casino",
@@ -1604,6 +1606,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photoCredit": "https://bunadimineata.ro/cluj/parcul-central-gazda-unui-festival-dedicat-culturii-urbane/"
   },
   "museum-square-carolina-obelisk": {
+    "photoAlt": {"zh": "博物馆广场上的卡罗琳方尖碑，左侧是方济各会教堂钟楼", "en": "The Carolina Obelisk in Museum Square with the Franciscan church tower on the left"},
     "kind": "landmark",
     "address": "Piața Muzeului",
     "query": "Obeliscul Carolina Piața Muzeului",
@@ -1611,6 +1614,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photoCredit": "https://commons.wikimedia.org/wiki/File:Obeliscul_Carolina_si_Biserica_franciscana.jpg"
   },
   "alexandru-borza-botanical-garden": {
+    "photoAlt": {"zh": "博尔扎植物园日本庭园里的红色拱桥和鸟居", "en": "A red arched bridge and torii gate in the Japanese garden at Alexandru Borza Botanical Garden"},
     "kind": "garden",
     "address": "Strada Republicii 42",
     "query": "Grădina Botanică Alexandru Borza",
@@ -1618,6 +1622,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/12/05.jpg"
   },
   "iuliu-hatieganu-university-sports-park": {
+    "photoAlt": {"zh": "大学体育公园内两侧绿树成荫的宽阔步道", "en": "A broad tree-lined path through Iuliu Hațieganu University Sports Park"},
     "kind": "garden",
     "address": "Strada Pandurilor 7",
     "query": "Parcul Sportiv Universitar Iuliu Hațieganu",
@@ -1625,6 +1630,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/12/DSCN5427-scaled.jpg"
   },
   "gheorgheni-park-iulius-mall": {
+    "photoAlt": {"zh": "格奥尔盖尼湖边的弧形木栈道与玻璃外墙建筑", "en": "A curved wooden promenade beside Gheorgheni Lake and a glass-fronted building"},
     "kind": "garden",
     "address": "Strada Alexandru Vaida Voevod 53B",
     "query": "Iulius Parc Cluj",
@@ -1635,6 +1641,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "the-rose-park": {
+    "photoAlt": {"zh": "玫瑰公园树荫下的户外健身器械和运动场地", "en": "Outdoor exercise equipment and a paved sports area among trees in Rose Park"},
     "kind": "garden",
     "address": "Aleea Rozelor",
     "query": "Parcul Rozelor",
@@ -1645,6 +1652,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "the-ethnographic-museum-of-transylvania": {
+    "photoAlt": {"zh": "民族志博物馆的渔业展陈，木舟和渔具摆在水岸照片前", "en": "A wooden boat and fishing gear in front of a waterside photograph at the Ethnographic Museum"},
     "kind": "museum",
     "address": "Strada Memorandumului 21",
     "query": "Muzeul Etnografic al Transilvaniei",
@@ -1652,6 +1660,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/11/Sala-Pescuit.jpg"
   },
   "the-mineralogy-museum": {
+    "photoAlt": {"zh": "矿物学博物馆的紫水晶晶簇，晶体附着在深色岩石上", "en": "Purple amethyst crystals on dark rock in the Mineralogy Museum collection"},
     "kind": "museum",
     "address": "Strada Mihail Kogălniceanu 1",
     "query": "Muzeul de Mineralogie UBB",
@@ -1659,6 +1668,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/11/Ametist-Muzeu-Mineralogie-UBB.jpg"
   },
   "david-prodan-museum": {
+    "photoAlt": {"zh": "大卫·普罗丹纪念馆内的书桌、地球仪和整墙藏书", "en": "A desk, globe and wall of books at the David Prodan Museum"},
     "kind": "museum",
     "address": "Strada Academician David Prodan 1, apt. 7",
     "query": "Muzeul Memorial David Prodan",
@@ -1667,6 +1677,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photoCredit": "https://booktes.com/bilet/muzeul-memorial-david-prodan"
   },
   "ubb-holocaust-museum": {
+    "photoAlt": {"zh": "大屠杀纪念博物馆所属的巴贝什-博雅伊大学校徽", "en": "The seal of Babeș-Bolyai University, home of the UBB Holocaust Museum"},
     "kind": "museum",
     "address": "Strada Croitorilor 13",
     "query": "Muzeul Holocaustului din Nordul Transilvaniei UBB",
@@ -1674,6 +1685,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2023/07/278975674_5581264888568083_8452024203410393007_n.jpg"
   },
   "the-paleontology-and-stratigraphy-museum": {
+    "photoAlt": {"zh": "古生物与地层学博物馆的展品拼图，包括菊石化石和骨架", "en": "A collage of ammonites, a skeleton and other exhibits at the Paleontology and Stratigraphy Museum"},
     "kind": "museum",
     "address": "Strada Mihail Kogălniceanu 1",
     "query": "Muzeul de Paleontologie-Stratigrafie UBB",
@@ -1681,6 +1693,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/11/Muzeul-de-Paleontologie-Stratigrafie.jpg"
   },
   "alexandru-duma-museum": {
+    "photoAlt": {"zh": "亚历山德鲁·杜马博物馆介绍图中的浅色建筑，外墙有竖排高窗", "en": "A pale building with tall vertical windows in the Alexandru Duma Museum listing"},
     "kind": "museum",
     "address": "Calea Moților 11",
     "query": "Muzeul Alexandru Duma",
@@ -1688,6 +1701,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2023/07/1.jpg"
   },
   "pharmacy-museum": {
+    "photoAlt": {"zh": "欣茨故居内通向药房博物馆展厅的入口", "en": "The entrance leading into the Pharmacy Museum galleries at Hintz House"},
     "kind": "museum",
     "address": "Piața Unirii 28",
     "query": "Muzeul Farmaciei Casa Hintz",
@@ -1695,6 +1709,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2024/02/1.jpeg"
   },
   "cluj-napoca-art-museum": {
+    "photoAlt": {"zh": "克卢日艺术博物馆所在的班菲宫，中央拱门上方是石雕装饰", "en": "The sculpted façade and central arch of Bánffy Palace, home of the Cluj-Napoca Art Museum"},
     "kind": "museum",
     "address": "Piața Unirii 30",
     "query": "Muzeul de Artă Cluj-Napoca",
@@ -1703,6 +1718,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photoCredit": "https://visitcluj.ro/palatele-clujului/"
   },
   "botanical-museum": {
+    "photoAlt": {"zh": "植物博物馆木制展柜中的标本瓶和植物图谱", "en": "Specimen jars and botanical illustrations in wooden cabinets at the Botanical Museum"},
     "kind": "museum",
     "address": "Strada Republicii 42",
     "query": "Muzeul Botanic UBB",
@@ -1711,6 +1727,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photoCredit": "https://cluj.com/locatii/muzeul-botanic-ubb/"
   },
   "romulus-vuia-national-ethnographic-park-2": {
+    "photoAlt": {"zh": "罗穆卢斯·武亚民族志公园里的木屋、院门和陡斜屋顶", "en": "Timber buildings and a gateway with steep roofs in Romulus Vuia Ethnographic Park"},
     "kind": "museum",
     "address": "Strada Tăietura Turcului",
     "query": "Parcul Etnografic Național Romulus Vuia",
@@ -1718,6 +1735,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/11/Casin-Imper-HR.jpg"
   },
   "vivariu-museum": {
+    "photoAlt": {"zh": "动物活体馆资料图中伏在枝条上的绿色变色龙", "en": "A green chameleon on a branch in the Vivarium collection photograph"},
     "kind": "museum",
     "address": "Strada Clinicilor 5–7",
     "query": "Vivarium UBB",
@@ -1725,6 +1743,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/11/Cameleon-cu-creastă-Cameleon-calyptratus-Yemen.jpg"
   },
   "the-zoological-museum": {
+    "photoAlt": {"zh": "动物学博物馆资料图中的雄鹿和分叉的鹿角", "en": "A stag with branching antlers in the Zoological Museum collection photograph"},
     "kind": "museum",
     "address": "Strada Clinicilor 5–7",
     "query": "Muzeul Zoologic UBB",
@@ -1732,6 +1751,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/11/Cerb-carpatin-Cervus-elaphus.jpg"
   },
   "national-history-museum-of-transylvania": {
+    "photoAlt": {"zh": "特兰西瓦尼亚国家历史博物馆街角建筑的外墙和阳台", "en": "The corner façade and balcony of the National History Museum of Transylvania"},
     "kind": "museum",
     "address": "Strada Constantin Daicoviciu 2",
     "query": "Muzeul Național de Istorie a Transilvaniei",
@@ -1740,6 +1760,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photoCredit": "https://commons.wikimedia.org/wiki/File:ClujMuzeulIstorie.jpg"
   },
   "museum-of-cluj-metropolitan-church": {
+    "photoAlt": {"zh": "克卢日都主教区博物馆内，肖像和玻璃展柜分列门口两侧", "en": "Portraits and glass cases flanking a doorway in the Metropolitan Church Museum"},
     "kind": "museum",
     "address": "Piața Avram Iancu",
     "query": "Muzeul Mitropoliei Clujului",
@@ -1748,12 +1769,14 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photoCredit": "https://visitcluj.ro/tourist_spot/muzeul-mitropoliei-clujului/"
   },
   "union-square-saint-michael": {
+    "photoAlt": {"zh": "联合广场上的圣米迦勒教堂，骑马雕像立在红瓦屋顶前", "en": "St Michael’s Church and the equestrian statue in Union Square"},
     "kind": "church",
     "address": "Piața Unirii",
     "query": "Biserica Sfântul Mihail",
     "photo": "https://clujtourism.ro/wp-content/uploads/2019/11/matei-corvin.jpg"
   },
   "calvaria-roman-catholic-church": {
+    "photoAlt": {"zh": "草坡上的卡尔瓦里亚教堂，树木间露出红瓦屋顶", "en": "Calvaria Church on a grassy rise, with a red roof visible through the trees"},
     "kind": "church",
     "address": "Strada Primăverii",
     "query": "Biserica Calvaria Mănăștur",
@@ -1765,6 +1788,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "church-of-franciscan-monastery": {
+    "photoAlt": {"zh": "方济各会教堂钟楼和博物馆广场上的卡罗琳方尖碑", "en": "The Franciscan church tower beside the Carolina Obelisk in Museum Square"},
     "kind": "church",
     "address": "Piața Muzeului",
     "query": "Biserica Franciscană",
@@ -1776,6 +1800,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "adormirea-maicii-domnului-assumption-of-virgin-mary-orthodox-metropolitan-cathedral": {
+    "photoAlt": {"zh": "夜间灯光照亮圣母安息东正教主教座堂的正面和穹顶", "en": "The façade and domes of the Orthodox Metropolitan Cathedral illuminated at night"},
     "kind": "church",
     "address": "Piața Avram Iancu",
     "query": "Catedrala Mitropolitană Ortodoxă",
@@ -1787,6 +1812,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "bob-greek-catholic-church": {
+    "photoAlt": {"zh": "从院子里看到的鲍勃希腊礼天主教堂和钟楼", "en": "Bob Greek Catholic Church and its bell tower seen from the courtyard"},
     "kind": "church",
     "address": "Strada Episcop Ioan Bob",
     "query": "Biserica Bob greco-catolică",
@@ -1798,6 +1824,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "calvinist-episcopal-cathedral": {
+    "photoAlt": {"zh": "加尔文宗主教堂的双塔和黄色正立面", "en": "The twin towers and yellow façade of the Calvinist Episcopal Cathedral"},
     "kind": "church",
     "address": "Bulevardul 21 Decembrie 1989",
     "query": "Biserica Reformată cu Două Turnuri",
@@ -1809,6 +1836,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "cu-cocos-with-rooster-reformed-church": {
+    "photoAlt": {"zh": "公鸡归正教堂的不对称塔楼和绿色尖顶", "en": "Asymmetrical towers with green spires at the Rooster Church"},
     "kind": "church",
     "address": "Calea Moților",
     "query": "Biserica Reformată cu Cocoș",
@@ -1820,6 +1848,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "evangelical-church": {
+    "photoAlt": {"zh": "福音路德会教堂临街的钟楼和红瓦屋顶", "en": "The street-facing bell tower and red roof of the Evangelical Lutheran Church"},
     "kind": "church",
     "address": "Bulevardul 21 Decembrie 1989",
     "query": "Biserica Evanghelică-Luterană Cluj",
@@ -1831,6 +1860,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "piarists-church": {
+    "photoAlt": {"zh": "皮亚里斯特教堂的双塔和巴洛克式正立面", "en": "The twin towers and Baroque façade of the Piarist Church"},
     "kind": "church",
     "address": "Strada Universității",
     "query": "Biserica Piaristă",
@@ -1842,6 +1872,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "schimbarea-la-fata-the-transfiguration-greek-catholic-cathedral": {
+    "photoAlt": {"zh": "冬日街景中的耶稣显圣容主教座堂和深色塔顶", "en": "Transfiguration Cathedral with its dark tower roof in a snowy street scene"},
     "kind": "church",
     "address": "Bulevardul Eroilor",
     "query": "Catedrala Greco-Catolică Schimbarea la Față",
@@ -1853,6 +1884,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "the-neologist-synagogue": {
+    "photoAlt": {"zh": "新派犹太会堂正面的圆窗、条纹砖墙和穹顶小塔", "en": "Round windows, striped brickwork and domed turrets on the Neolog Synagogue"},
     "kind": "church",
     "address": "Strada Horea 21",
     "query": "Templul Memorial al Deportaților Cluj",
@@ -1864,6 +1896,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "the-reformed-church": {
+    "photoAlt": {"zh": "科格尔尼恰努街归正教堂的高山墙和尖拱窗", "en": "The tall gable and pointed windows of the Reformed Church on Kogălniceanu Street"},
     "kind": "church",
     "address": "Strada Mihail Kogălniceanu",
     "query": "Biserica Reformată de pe Ulița Lupilor",
@@ -1875,6 +1908,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "unitarian-cathedral": {
+    "photoAlt": {"zh": "一位论派主教座堂的浅色钟楼和临街入口", "en": "The pale bell tower and street entrance of the Unitarian Cathedral"},
     "kind": "church",
     "address": "Bulevardul 21 Decembrie 1989",
     "query": "Biserica Unitariană Cluj",
@@ -1886,6 +1920,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "the-bogdanffy-house": {
+    "photoAlt": {"zh": "街角的博格丹菲故居，红瓦屋顶下是两层浅色外墙", "en": "Bogdánffy House on a street corner with a red roof and two-storey façade"},
     "kind": "museum",
     "address": "Strada Avram Iancu 1",
     "query": "Casa Bogdánffy Fundația Plan B",
@@ -1894,6 +1929,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     "photoCredit": "https://maszol.ro/kultura/Kolozsvaron-nyit-kortars-kepzomuveszeti-muzeumot-egy-vilaghiru-erdelyi-festo"
   },
   "the-railway-station-palace": {
+    "photoAlt": {"zh": "从站前广场望向克卢日火车站的历史站房", "en": "The historic Cluj-Napoca railway station building seen across the square"},
     "kind": "landmark",
     "address": "Piața Gării",
     "query": "Gara Cluj-Napoca",
@@ -1905,6 +1941,7 @@ export const visitDetails: Record<string, VisitDetails> = {
     }
   },
   "babos-palace": {
+    "photoAlt": {"zh": "鲍博什宫街角突出的塔楼和装饰尖顶", "en": "The projecting corner tower and ornate spire of Babos Palace"},
     "kind": "landmark",
     "address": "Strada Regele Ferdinand",
     "query": "Palatul Babos",

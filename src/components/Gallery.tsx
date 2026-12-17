@@ -3,23 +3,13 @@
 import { useLocale, useTranslations } from 'next-intl';
 import { useState, useCallback, useLayoutEffect, useRef } from 'react';
 
-const photos = [
-  { src: '/gallery/images (1).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (2).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (3).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (4).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (5).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (6).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (7).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (8).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (9).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (10).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (11).jpg', alt: 'Reference image — location unverified' },
-  { src: '/gallery/images (12).jpg', alt: 'Reference image — location unverified' },
-];
+const photos = Array.from({length: 12}, (_, index) => ({
+  src: `/gallery/images (${index + 1}).jpg`,
+}));
 
 export default function Gallery() {
   const t = useTranslations('gallery');
+  const captions: string[] = t.raw('captions');
   const locale = useLocale();
   const labels = locale === 'zh'
     ? { open: '打开图片', close: '关闭图片查看器', previous: '上一张图片', next: '下一张图片' }
@@ -105,7 +95,7 @@ export default function Gallery() {
                   key={i}
                   type="button"
                   aria-haspopup="dialog"
-                  aria-label={`${labels.open}: ${t('reference')} ${i + 1}`}
+                  aria-label={`${labels.open} ${i + 1}: ${captions[i]}`}
                   className={`gallery-item relative group cursor-pointer ${i === 0 ? 'col-span-2 row-span-2' : ''}`}
                   onClick={(event) => {
                     openerRef.current = event.currentTarget;
@@ -115,7 +105,7 @@ export default function Gallery() {
                 >
                   <img
                     src={photo.src}
-                    alt={`${t('reference')} ${i + 1}`}
+                    alt={captions[i]}
                     className="w-full h-full object-cover rounded-lg"
                     style={{ minHeight: i === 0 ? '400px' : '180px' }}
                     loading="lazy"
@@ -219,7 +209,7 @@ export default function Gallery() {
 
           <img
             src={photos[currentIndex].src}
-            alt={`${t('reference')} ${currentIndex + 1}`}
+            alt={captions[currentIndex]}
             className="max-w-[90vw] max-h-[85vh] object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}
           />

@@ -67,7 +67,7 @@ export default async function GuidePage({params}: GuideProps) {
             {details.photo && (
               <figure className="absolute inset-0">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={details.photo} alt={content.title} className="h-full w-full object-cover" fetchPriority="high" />
+                <img src={details.photo} alt={details.photoAlt[locale]} className="h-full w-full object-cover" fetchPriority="high" />
                 <div className="travel-guide-hero-shade absolute inset-0" />
               </figure>
             )}
