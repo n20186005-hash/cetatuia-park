@@ -143,6 +143,9 @@ export default async function GuidePage({params}: GuideProps) {
             <h2 className="font-display text-2xl mb-4">{zh ? '继续探索' : 'Continue exploring'}</h2>
             <ul className="grid gap-3 sm:grid-cols-2">
               <li><a className="underline" href={`/${locale}`}>{zh ? '采图亚：山顶景观与堡垒历史' : 'Cetățuia: hilltop panorama and fortress history'}</a></li>
+              {slug === 'romulus-vuia-national-ethnographic-park-2' && (
+                <li><a className="block rounded-xl border border-[var(--border-color)] bg-[var(--bg-primary)] p-4 hover:underline" href={`/${locale}/guides/hoia-baciu-forest`}>{zh ? '从博物馆附近步行去 Hoia-Baciu 森林' : 'Walk to Hoia-Baciu Forest from the museum approach'}</a></li>
+              )}
               {[...guides.slice(0, 3).filter(entry => entry.slug !== slug), ...relatedGuides.filter(entry => !guides.slice(0, 3).includes(entry))].map(entry => (
                 <li key={entry.slug}><a className="block rounded-xl border border-[var(--border-color)] bg-[var(--bg-primary)] p-4 hover:underline" href={`/${locale}/guides/${entry.slug}`}>{entry[locale].title}</a></li>
               ))}
