@@ -27,6 +27,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : 'en'} suppressHydrationWarning>
       <head>
+        <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -43,6 +44,11 @@ export default async function LocaleLayout({
         />
       </head>
       <body className="min-h-screen">
+        <template
+          dangerouslySetInnerHTML={{
+            __html: '<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634"></script>',
+          }}
+        />
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>
