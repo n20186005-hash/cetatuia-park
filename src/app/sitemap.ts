@@ -3,7 +3,7 @@ import {guides} from '@/data/guides';
 
 export default function sitemap() {
   const paths = [
-    '', '/guides/hoia-baciu-forest', '/privacy-policy', '/terms-of-service', '/cookie-settings',
+    '', '/cluj-travel-map', '/guides/hoia-baciu-forest', '/privacy-policy', '/terms-of-service', '/cookie-settings',
     ...guides.map(g => `/guides/${g.slug}`),
   ];
   return ['zh', 'en'].flatMap(locale => paths.map(path => ({
