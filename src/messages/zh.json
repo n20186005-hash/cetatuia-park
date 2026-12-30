@@ -170,7 +170,7 @@
   },
   "privacy": {
     "title": "隐私政策",
-    "lastUpdated": "更新日期：2026 年 11 月 23 日",
+    "lastUpdated": "更新日期：2026 年 12 月 30 日",
     "sections": [
       {
         "heading": "网站功能与存储",
@@ -178,13 +178,17 @@
       },
       {
         "heading": "外部资源",
-        "content": "加载 Google Fonts 和嵌入式 Google 地图会连接 Google，并可能发送 IP 地址等连接信息。外部链接所指服务有各自的隐私政策。本网站源码没有有效的分析或广告集成；Cookie 设置页说明相关限制。"
+        "content": "加载 Google Fonts 和嵌入式 Google 地图会连接 Google，并可能发送 IP 地址等连接信息。外部链接所指服务有各自的隐私政策。"
+      },
+      {
+        "heading": "Trip.com 推广链接",
+        "content": "点击地图攻略中的推广链接后，浏览器会向 Trip.com 发送含推广标识的网址及 IP 地址等连接信息。Trip.com 可能依据其隐私政策使用 Cookie 将预订归因给本站。本站可能获得佣金，不在本站收取订单或付款信息。"
       }
     ]
   },
   "terms": {
     "title": "服务条款",
-    "lastUpdated": "更新日期：2026 年 11 月 23 日",
+    "lastUpdated": "更新日期：2026 年 12 月 30 日",
     "sections": [
       {
         "heading": "1. 接受条款",
@@ -201,12 +205,16 @@
       {
         "heading": "4. 责任限制",
         "content": "对于因使用或无法使用本网站或其中包含的信息而导致的任何直接、间接、附带或后果性损害，我们概不负责。"
+      },
+      {
+        "heading": "5. 推广与外部预订",
+        "content": "本站独立提供免费攻略，通过 Trip.com 推广链接预订可能为本站带来佣金。本站不售票、不承办游戏。预订前请在 Trip.com 核对价格、可订情况、服务商和退改条款。付款及售后请联系预订平台或服务商。"
       }
     ]
   },
   "cookieSettings": {
     "title": "Cookie 设置",
-    "description": "本网站没有有效的分析或广告集成。原有偏好开关未控制任何服务，现已移除。浏览器设置可清除主题或语言偏好，但不能阻止 Google Fonts 或嵌入式地图发出请求。",
+    "description": "浏览器设置可清除主题或语言偏好，但不能阻止 Google Fonts 或嵌入式地图发出请求。地图攻略中的推广链接本身不在本站设置 Trip.com Cookie。点击后请在 Trip.com 或浏览器中管理该平台的 Cookie。",
     "essential": {
       "title": "必要的 Cookie",
       "description": "网站基本功能所需。",

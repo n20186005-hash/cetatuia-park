@@ -170,7 +170,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: 23 November 2026",
+    "lastUpdated": "Last updated: 30 December 2026",
     "sections": [
       {
         "heading": "Site features and storage",
@@ -178,13 +178,17 @@
       },
       {
         "heading": "External resources",
-        "content": "Google Fonts and the embedded Google Map contact Google when loaded and may send connection information such as your IP address. External links open services with their own privacy policies. There is no active analytics or advertising integration in this site’s source. Cookie settings explains these limits."
+        "content": "Google Fonts and the embedded Google Map contact Google when loaded and may send connection information such as your IP address. External links open services with their own privacy policies."
+      },
+      {
+        "heading": "Trip.com affiliate links",
+        "content": "When you follow the travel map’s affiliate link, your browser sends Trip.com the URL with referral identifiers and connection details such as your IP address. Trip.com may use cookies under its own privacy policy to attribute bookings to us. We may earn a commission. We do not collect booking or payment details on this site."
       }
     ]
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: 23 November 2026",
+    "lastUpdated": "Last updated: 30 December 2026",
     "sections": [
       {
         "heading": "1. Acceptance of Terms",
@@ -201,12 +205,16 @@
       {
         "heading": "4. Limitation of Liability",
         "content": "We shall not be held liable for any direct, indirect, incidental, or consequential damages resulting from the use or inability to use this website or the information contained herein."
+      },
+      {
+        "heading": "5. Affiliate links and external bookings",
+        "content": "Our independent guides are free. We may earn a commission from Trip.com bookings. We do not sell tickets or operate the game. Check prices, availability, the provider and cancellation terms on Trip.com before booking. Contact the platform or provider for payment and after-sales support."
       }
     ]
   },
   "cookieSettings": {
     "title": "Cookie Settings",
-    "description": "This site has no active analytics or advertising integration. The former preference switches did not control a service and have been removed. Browser settings can clear theme or locale preferences; they do not prevent Google Fonts or the embedded map from making requests.",
+    "description": "Clearing theme and language preferences in your browser does not prevent requests to Google Fonts or the embedded map. The affiliate link itself sets no Trip.com cookies on this site. After following it, manage those cookies on Trip.com or in your browser.",
     "essential": {
       "title": "Essential Cookies",
       "description": "Required for basic website functionality.",

@@ -215,6 +215,15 @@ export default async function TravelMap({params}:Props) {
               <p>{s[zh?4:3]}</p>
               <a className={link} href={'/'+locale+(s[2]?'/guides/'+s[2]:'')}>{zh?'查看相关指南':'Related guide'} · {i+1}.{j+1}</a>
             </li>)}</ol>
+          {i===2 && <aside className="mt-6 rounded-xl border border-[var(--border-color)] p-4 space-y-3">
+            <h3 className="font-display text-xl">{zh?'想沿路解谜？马加什国王寻宝游戏':'Prefer puzzles? King Matthias Treasure Hunt'}</h3>
+            <p>{zh?'上面三站可免费自走。想边逛边解谜，可另选这款约 90–120 分钟的付费离线游戏，沿游戏自己的路线探索采图亚山和克卢日市内景点。费用仅用于自助游戏，不是公园门票，也不含导游。付款前请核对游戏语言、起点和下载说明。':'Walk the three stops above for free. For a puzzle walk, the paid offline game follows its own route through Cluj-Napoca, including Cetățuia Hill, in about 90–120 minutes. You pay for a self-guided game. No park ticket or guide is included. Check the language, starting point and download instructions before booking.'}</p>
+            <p className="text-sm leading-6">{zh?'通过下方推广链接预订，本站可能获得佣金。':'We may earn a commission if you book through this affiliate link.'}</p>
+            <a href={'https://hk.trip.com/things-to-do/detail/106970801/?Allianceid=7974128&SID=339471119&trip_sub1=&trip_sub3=D22931953'}
+              rel="sponsored" className="flex w-full sm:max-w-[320px] min-h-[64px] items-center justify-center rounded-xl bg-[#234830] hover:bg-[#16321f] text-white text-center text-lg font-bold px-3 py-3 focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-amber-500">
+              {zh?'在 Trip.com 查看游戏价格':'Check game price on Trip.com'}
+            </a>
+          </aside>}
         </section>)}
         <h2 className="font-display text-3xl mt-12 mb-4">{zh?'出发前':'Before setting out'}</h2>
         <p>{zh?'夏天先走山坡，午间到树荫下休息。提前保存园图、保险和证件副本，按国籍核对入境要求。CTP 售票机可看现金或刷卡选项，另备少量列伊。按设备备欧式两圆脚转接头。紧急情况拨 112。':'In summer climb early and take a shaded lunch break. Save maps, insurance and ID copies offline and check entry rules for your passport. Look for cash or card options at CTP machines and carry spare lei. Pack a European two-pin adapter if needed. Call 112 in an emergency.'}</p>
